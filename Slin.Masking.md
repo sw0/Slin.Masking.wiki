@@ -15,7 +15,7 @@ dotnet add package Slin.Masking
 ```
 
 ## Introduction of masking formats
-Please refer to page [Masking Format] about masking format.
+Please refer to page [Masking Format](https://github.com/sw0/Slin.Masking/wiki/Masking-Format) about masking format.
 
 ## Basic Usages
 ### Introduction of masking formats
