@@ -21,13 +21,15 @@ Please refer to page [Masking Format] about masking format.
 ### Introduction of masking formats
 Please refer to page [Masking Format] about masking format
 
-### In-place masking
+### In-place sensitive string masking
 There is built-in extension method `Mask`, so you can use it as you want:
 
 Example 1, mask all characters
 ```csharp
 var ssn = "101123456";
 var masked = ssn.Mask(); //ssn.Mask("*")
+Console.WriteLine(masked);
+//output: *********
 ```
 
 Example 2, mask some of the characters
@@ -49,5 +51,8 @@ var masked = firstName.Mask("L2");
 Console.WriteLine(masked);
 //output: St***
 ```
+
+### Object masking
+To masking object, we need to know which properties are sensitive properties. To do this, we need to know the definitions of sensitive keys and the masking format for them.
 
   
