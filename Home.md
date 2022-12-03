@@ -21,7 +21,9 @@ Slin.Masking.NLog is built base on `Slin.Masking`. If you're using NLog to write
 
 If you don't use NLog, but you want masking, you can just refer to `Slin.Masking`.
 
+![application-log-with-masking](https://github.com/sw0/Slin.Masking/blob/main/docs/masking-app-log.jpg?raw=true)
 
+![traffic log with masking](https://github.com/sw0/Slin.Masking/blob/main/docs/masking-traffic-log.jpg?raw=true)
 
 # Get Started of Slin.Masking.NLog
 
